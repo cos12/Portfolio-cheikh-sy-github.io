@@ -1,0 +1,8 @@
+# Empêche l'accès HTTP direct aux messages enregistrés
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

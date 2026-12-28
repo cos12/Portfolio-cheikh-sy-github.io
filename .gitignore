@@ -1,0 +1,6 @@
+# Secrets et configuration locale
+config/mail.php
+
+# Messages et journaux locaux
+storage/messages.jsonl
+storage/mail.log
